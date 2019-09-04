@@ -8,6 +8,7 @@
 * [Troubleshooting Guide](https://docs.google.com/document/d/1xmeaYrG7acus7l1wDGCNiTrfNi9XKzZDJUq7-DqLWaU/edit)
 * [HTML Color Code Generator & Color Picker](https://htmlcolorcodes.com/color-picker/)
 * [Lorem Ipsum generator](https://loremipsum.io)
+* [HTML Boilerplate to copy/paste](https://raw.githubusercontent.com/smriazati/web-based-mm-fall19/master/class-demos/boilerplate.html)
 
 # Labs
 
@@ -22,7 +23,6 @@
 
 ## Lab 1 
 * [Lab 1 Assignment](https://mjvo.github.io/tutorials/web-multimedia/week1/)
-* [Example of Lab 1 HTML code](https://raw.githubusercontent.com/smriazati/web-based-mm-fall19/master/labs/lab1/about-me.html)
 
 ## Week 2 Reading 
 
