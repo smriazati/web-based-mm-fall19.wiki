@@ -31,5 +31,10 @@
 
 ## Lab 2 
 
-* [CSS 1 demo](https://github.com/smriazati/web-based-mm-fall19/blob/master/class-demos/class-site-demo.zip?raw=true) 
-* [CSS 1 demo - complete](https://github.com/smriazati/web-based-mm-fall19/blob/master/class-demos/class-site-done.zip?raw=true)
+* [Lab 2 assignment](https://urldefense.proofpoint.com/v2/url?u=https-3A__mjvo.github.io_tutorials_web-2Dmultimedia_week2_&d=DwMGaQ&c=imBPVzF25OnBgGmVOlcsiEgHoG1i6YHLR0Sj_gZ4adc&r=QiM4Fd0nOnj2X6Ny8sXhDqeyPYj-lbizrVB2YDKu4OQ&m=gDQvmgt77RE5k0qmJ22tx8Nmp1QQwfVkmfqu0fc-VVc&s=4yMDZedR-SfRaqURpkinMRS3LPLrf0pqZJLrkGz-B6g&e=)
+* [CSS 1 in class demo](https://github.com/smriazati/web-based-mm-fall19/blob/master/class-demos/class-site-demo.zip?raw=true) 
+* [CSS 1 in class demo - complete](https://github.com/smriazati/web-based-mm-fall19/blob/master/class-demos/class-site-done.zip?raw=true)
+
+## Week 3 Reading
+
+* Read: Chapters 10 - 13 and 16 - 17 (see Mark Olson email 12:29PM 9/5 for PDF attachment) PDF attached) from Duckett, J. (2011) HTML & CSS: Design and Build Websites. Indianapolis, IN: John Wiley & Sons.  
