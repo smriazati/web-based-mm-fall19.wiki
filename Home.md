@@ -14,6 +14,7 @@ Lab assignments are due by email to Sarah before the first lab section each week
 * [Lorem Ipsum generator](https://loremipsum.io)
 * [HTML Boilerplate to copy/paste](https://raw.githubusercontent.com/smriazati/web-based-mm-fall19/master/class-demos/boilerplate.html)
 * [My favorite CSS Hack](https://dev.to/gajus/my-favorite-css-hack-32g3)
+* [OIT Guide for Filezilla/Server issues](https://oit.duke.edu/help/articles/cifs-correcting-permissions-publichtml)
 
 # Labs
 
