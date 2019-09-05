@@ -3,6 +3,10 @@
 * sarah.riazati@duke.edu
 * office hours - Wednesday afternoon & Mondays 12-2, by appointmentt
 
+# When are things due? 
+
+Lab assignments are due by email to Sarah before the first lab section each week.
+
 # Resources
 
 * [Troubleshooting Guide](https://docs.google.com/document/d/1xmeaYrG7acus7l1wDGCNiTrfNi9XKzZDJUq7-DqLWaU/edit)
