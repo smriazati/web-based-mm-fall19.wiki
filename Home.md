@@ -9,6 +9,7 @@
 * [HTML Color Code Generator & Color Picker](https://htmlcolorcodes.com/color-picker/)
 * [Lorem Ipsum generator](https://loremipsum.io)
 * [HTML Boilerplate to copy/paste](https://raw.githubusercontent.com/smriazati/web-based-mm-fall19/master/class-demos/boilerplate.html)
+* [My favorite CSS Hack](https://dev.to/gajus/my-favorite-css-hack-32g3)
 
 # Labs
 
@@ -37,4 +38,4 @@
 
 ## Week 3 Reading
 
-* Read: Chapters 10 - 13 and 16 - 17 (see Mark Olson email 12:29PM 9/5 for PDF attachment) PDF attached) from Duckett, J. (2011) HTML & CSS: Design and Build Websites. Indianapolis, IN: John Wiley & Sons.  
+* Read: Chapters 10 - 13 and 16 - 17 (see Mark Olson email 12:29PM 9/5 for PDF attachment) from Duckett, J. (2011) HTML & CSS: Design and Build Websites. Indianapolis, IN: John Wiley & Sons.  
