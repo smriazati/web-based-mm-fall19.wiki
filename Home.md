@@ -55,4 +55,4 @@ Lab assignments are due by email to Sarah before the first lab section each week
 * [Box model - HTML & CSS Is Hard](https://internetingishard.com/html-and-css/css-box-model)
 * [Floats - HTML & CSS Is Hard](https://internetingishard.com/html-and-css/floats)
 * [Responsive design](https://internetingishard.com/html-and-css/responsive-design) 
-* [Viewport](https://bitsofco.de/responsive-design-viewport/
+* [Viewport](https://bitsofco.de/responsive-design-viewport)
