@@ -48,7 +48,7 @@ Lab assignments are due by email to Sarah before the first lab section each week
 
 ## Lab 3
 
-* [https://mjvo.github.io/tutorials/web-multimedia/week3](Lab 3 Assignment)
+* [Lab 3](https://mjvo.github.io/tutorials/web-multimedia/week3)
 
 ## Week 4 Reading
 
