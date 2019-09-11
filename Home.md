@@ -44,3 +44,15 @@ Lab assignments are due by email to Sarah before the first lab section each week
 ## Week 3 Reading
 
 * Read: Chapters 10 - 13 and 16 - 17 (see Mark Olson email 12:29PM 9/5 for PDF attachment) from Duckett, J. (2011) HTML & CSS: Design and Build Websites. Indianapolis, IN: John Wiley & Sons.  
+
+
+## Lab 3
+
+* [https://mjvo.github.io/tutorials/web-multimedia/week3/](Lab 3 Assignment)
+
+## Week 4 Reading
+
+* [Box model - HTML & CSS Is Hard](https://internetingishard.com/html-and-css/css-box-model)
+* [Floats - HTML & CSS Is Hard](https://internetingishard.com/html-and-css/floats)
+* [Responsive design](https://internetingishard.com/html-and-css/responsive-design) 
+* [Viewport](https://bitsofco.de/responsive-design-viewport/
